@@ -1,0 +1,395 @@
+.register {
+  --ink: #223631;
+  --muted: #64736b;
+  --background: #f5f6ef;
+  --line: #dce2d7;
+  --surface: #fffefa;
+  --green: #215648;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.register-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.register-header-inner,
+.register-main,
+.register-footer {
+  width: min(100% - 48px, 1024px);
+  margin-inline: auto;
+}
+.register-header-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.register-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 19px;
+  font-weight: 750;
+  text-decoration: none;
+}
+.register-icon {
+  width: 43px;
+  height: 43px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+.register-icon svg,
+.register-tabs svg,
+.register-button svg,
+.register-choices svg {
+  width: 20px;
+  height: 20px;
+}
+.register-brand-icon {
+  background: var(--green);
+  color: white;
+}
+.register-wallet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.register-wallet-account,
+.register-network code,
+.register-message code {
+  font:
+    500 0.81rem ui-monospace,
+    monospace;
+}
+.register-main {
+  flex: 1;
+  padding-block: 41px 50px;
+}
+.register-page-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+.register-course {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 650;
+  margin: 0 0 6px;
+}
+.register h1 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 760;
+  line-height: 1.08;
+  letter-spacing: -0.052em;
+}
+.register-network {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+}
+.register-network > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #36826a;
+}
+.register-tabs {
+  display: flex;
+  gap: 25px;
+  border-bottom: 1px solid var(--line);
+}
+.register-tabs a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 0 2px 12px;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--muted);
+}
+.register-tabs a[aria-current="page"] {
+  border-color: var(--green);
+  color: var(--green);
+}
+.register-content {
+  display: grid;
+  gap: 22px;
+  margin-top: 23px;
+}
+.register-section-title {
+  margin: 0 0 10px;
+  font-size: 23px;
+  line-height: 1.22;
+  letter-spacing: -0.027em;
+  font-weight: 720;
+}
+.register-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.register-stat,
+.register-card {
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 24px;
+  background: var(--surface);
+}
+.register-stat {
+  min-height: 101px;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+.register-stat p,
+.register-help {
+  color: var(--muted);
+  margin: 0;
+  font-size: 14px;
+}
+.register-stat strong {
+  font-size: 29px;
+  line-height: 1.12;
+  display: block;
+  margin-top: 3px;
+}
+.register-icon-green {
+  color: #1c624c;
+  background: #e4f0e5;
+}
+.register-icon-amber {
+  color: #8d5a25;
+  background: #f8eddb;
+}
+.register-icon-neutral {
+  color: #49594d;
+  background: #ecf0e7;
+}
+.register-help {
+  margin-bottom: 18px;
+}
+.register-field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.register-field label,
+.register-choices legend {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 670;
+}
+.register-search {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  max-width: 570px;
+}
+.register-search .register-field {
+  flex: 1;
+}
+.register-input {
+  width: 100%;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #c9d2c8;
+  border-radius: 8px;
+  height: 44px;
+  padding: 0 12px;
+  box-shadow: none;
+  font-size: 16px;
+}
+.register-button {
+  min-height: 44px;
+  gap: 8px;
+  border-radius: 8px;
+  box-shadow: none;
+  padding-inline: 15px;
+  font-size: 14px;
+}
+.register-button-outline {
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.register-button-primary {
+  color: #fff;
+  background: var(--green);
+  border-color: var(--green);
+}
+.register-button-primary:hover:not(:disabled) {
+  background: #174437;
+}
+.register-button:focus-visible,
+.register a:focus-visible,
+.register-input:focus-visible {
+  outline: 2px solid #237459;
+  outline-offset: 3px;
+}
+.register-input[aria-invalid="true"] {
+  border-color: #9e3f31;
+}
+.register-result {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 12px 14px;
+  max-width: 570px;
+  background: #edf2e8;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.register-result-present {
+  color: var(--green);
+}
+.register-mark {
+  max-width: 660px;
+}
+.register-mark form {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+.register-mark .register-field {
+  width: min(100%, 400px);
+}
+.register-choices {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  display: flex;
+  gap: 9px;
+}
+.register-choices legend {
+  margin-bottom: 6px;
+}
+.register-choices label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 11px;
+  cursor: pointer;
+}
+.register-choices label.is-choice-selected {
+  border-color: #508775;
+  background: #eaf3e9;
+}
+.register-choices input {
+  accent-color: var(--green);
+}
+.register-message {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.register-help + .register-message {
+  margin: 0 0 17px;
+}
+.register-main > .register-message {
+  margin: 0 0 15px;
+}
+.register-message-error {
+  color: #812c22;
+  border-color: #e7c1b6;
+  background: #fcf0ea;
+}
+.register-message-info {
+  color: #4a5441;
+  border-color: #dadecb;
+  background: #f2f4e8;
+}
+.register-message-success {
+  color: #18513e;
+  border-color: #c4decb;
+  background: #edf6ec;
+  display: grid;
+  gap: 4px;
+}
+.register-footer {
+  padding-block: 14px 21px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .register-header-inner,
+  .register-main,
+  .register-footer {
+    width: calc(100% - 28px);
+  }
+  .register-header-inner {
+    min-height: 64px;
+    gap: 8px;
+  }
+  .register-brand {
+    font-size: 16px;
+    gap: 6px;
+  }
+  .register-brand-icon {
+    width: 33px;
+    height: 33px;
+  }
+  .register-wallet-account {
+    display: none;
+  }
+  .register-button-outline {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  .register-main {
+    padding-top: 28px;
+  }
+  .register-page-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+  .register-stats {
+    gap: 6px;
+  }
+  .register-stat {
+    display: grid;
+    gap: 5px;
+    padding: 10px;
+  }
+  .register-stat .register-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .register-stat p {
+    font-size: 12px;
+  }
+  .register-card {
+    padding: 16px;
+  }
+  .register-tabs {
+    gap: 15px;
+  }
+}
